@@ -1,0 +1,55 @@
+# Build artifacts
+/build/
+/dist/
+/target/
+/out/
+/bin/
+*.o
+*.so
+*.dylib
+*.dll
+
+# Dependencies (language-specific)
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.pyo
+.pyd
+
+# IDE and editor artifacts
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test artifacts
+coverage/
+.nyc_output/
+htmlcov/
+.pytest_cache/
+
+# Generated files
+*.generated.*
+/generated/
+
+# Logs
+*.log
+logs/
+
+# Environment files (may contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Health reports (generated)
+/health-report.json
+/reports/
